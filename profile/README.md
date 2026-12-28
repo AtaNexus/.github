@@ -28,13 +28,13 @@ AI-powered prep platform for the Australian Citizenship Test. Tackles the langua
 ### [Prompt Cheat](https://chromewebstore.google.com/detail/prompt-cheat/nnhnpakgfgddpdmpdenohgplaihiecam)
 Chrome extension that centralises, organises, and one-click-inserts your prompts into ChatGPT, Claude, and Gemini. Smart search, tag-based categories, template variables (`$SELECTION`, `$CURRENT_FILE`), cloud sync via Google account, JSON import/export. Landing page at [prompt-cheat.com](https://prompt-cheat.com).
 
-### LeapEdge
+### [LeapEdge](https://leapedge.atanexus.com)
 Deep-in-the-money LEAP options scanner. Ranks contracts by delta (≥ 0.70), DTE, liquidity, and spread guardrails so capital-efficient long-dated calls surface fast. FastAPI + Next.js on Firebase, with Alpha Vantage as the data provider and scheduled daily scans via Cloud Scheduler.
 
 ### [LeapEdge Clip](https://leapedge.app)
 Paste a YouTube URL, get a structured trading-research dossier — transcript → key points → insights, each anchored to a verbatim supporting quote so you can verify before you act. Daily-digest email summarises disagreements and high-conviction calls across the videos you analysed. *Not financial advice.*
 
-### [MyPathOS](https://mypathos-dab27.web.app)
+### [MyPathOS](https://mypathos.life)
 AI-powered Chinese metaphysics platform. Generates personalised Bazi (八字) and Zi Wei Dou Shu life charts with decade forecasts, blending traditional divination with modern LLM-driven interpretation.
 
 ## 🛠️ Tech
@@ -55,7 +55,7 @@ What we actually ship with:
 - 🌐 [atanexus.com](https://atanexus.com)
 - 💼 [LinkedIn](https://linkedin.com/company/atanexus)
 - 🐙 [GitHub](https://github.com/AtaNexus)
-- 🐦 [X / Twitter](https://twitter.com/atanexus)
+- 🐦 [X / Twitter](https://x.com/atanexus)
 - ✉️ [ivan@atanexus.com](mailto:ivan@atanexus.com)
 
 ---
