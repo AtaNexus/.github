@@ -23,7 +23,7 @@ Atanexus is a studio for AI agents that actually help. We build products we'd us
 Five products live today:
 
 ### [CitizenReady](https://citizenready.com.au)
-AI-powered prep platform for the Australian Citizenship Test. Tackles the language barrier and the mandatory-pass requirement for values questions with a freemium model: unlimited Values practice, a free mock test, and a full 522-question bank for premium users.
+AI-powered prep platform for the Australian Citizenship Test. Tackles the language barrier and the mandatory-pass requirement for values questions with a freemium model: unlimited Values practice, a free mock test, and a full 443-question bank for premium users.
 
 ### [Prompt Cheat](https://chromewebstore.google.com/detail/prompt-cheat/nnhnpakgfgddpdmpdenohgplaihiecam)
 Chrome extension that centralises, organises, and one-click-inserts your prompts into ChatGPT, Claude, and Gemini. Smart search, tag-based categories, template variables (`$SELECTION`, `$CURRENT_FILE`), cloud sync via Google account, JSON import/export. Landing page at [prompt-cheat.com](https://prompt-cheat.com).
