@@ -20,7 +20,10 @@ Atanexus is a studio for AI agents that actually help. We build products we'd us
 
 ## 🚀 Projects
 
-Five products live today:
+Six products live today:
+
+### [CiteProof](https://citeproof.atanexus.com)
+AI admissions accuracy for Australian schools. Checks what AI search says about tuition fees, scholarships, boarding, open days, and enrolment policies, and publishes owner-verified school answers.
 
 ### [CitizenReady](https://citizenready.com.au)
 AI-powered prep platform for the Australian Citizenship Test. Tackles the language barrier and the mandatory-pass requirement for values questions with a freemium model: unlimited Values practice, a free mock test, and a full 443-question bank for premium users.
@@ -73,5 +76,5 @@ What we actually ship with:
 </p>
 
 <p align="center">
-  © 2026 Atanexus. All rights reserved.
+  © 2027 Atanexus. All rights reserved.
 </p>
